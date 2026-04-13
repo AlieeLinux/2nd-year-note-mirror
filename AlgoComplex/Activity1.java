@@ -1,7 +1,6 @@
-import java.util.Scanner;
+// Author: Cyrus Troy C. Bazar
 
-//- At least one repeated value
-//- At least one negative or zero value
+import java.util.Scanner;
 
 public class Activity1 {
     public static void main(String [] args) {
