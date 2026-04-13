@@ -37,7 +37,7 @@ Program Requirements
 ### Step 1: User Input
 
 - Ask how many values will be entered (3–10 only)
-- Use the last 3 digits of your student IDas part of your dataset
+- Use the last 3 digits of your student ID as part of your dataset
 - Include:
 - At least one repeated value
 - At least one negative or zero value
